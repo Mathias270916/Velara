@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/velara-control",
+      "destination": "/admin.html"
+    }
+  ]
+}
